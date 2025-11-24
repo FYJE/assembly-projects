@@ -4,7 +4,7 @@ A collection of x86 Assembly (MASM/TASM) programs designed for learning and prac
 Each project demonstrates fundamental concepts such as character handling, looping, macros, arrays, and string manipulation.
 
 
-🔹 1. BiggestAscii.asm
+ 1. BiggestAscii.asm
 Description
 
 Reads characters one by one from the keyboard and tracks the character with the highest ASCII value.
@@ -20,7 +20,7 @@ Looping and branching
 
 Simple variable storage
 
-🔹 2. PrimesArray.asm
+ 2. PrimesArray.asm
 Description
 
 Processes an array of integers and checks each one to determine whether it is prime.
@@ -36,7 +36,7 @@ Division instruction for primality test
 
 Prints the result array using DOS interrupt
 
-🔹 3. StringCompareUpper.asm
+ 3. StringCompareUpper.asm
 Description
 
 Reads two user-input strings, converts both to uppercase manually, then compares them alphabetically.
